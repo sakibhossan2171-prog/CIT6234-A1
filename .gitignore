@@ -1,0 +1,7 @@
+imdb/
+*.csv
+*.zip
+*.dump
+imdb_dw*.sql
+.DS_Store
+Thumbs.db
